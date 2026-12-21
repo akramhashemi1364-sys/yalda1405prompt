@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مجموعه پرامپت‌های یلدا</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Tahoma, Arial, sans-serif;
+  background:linear-gradient(135deg,#160b12,#32101b 45%,#12080d);
+  color:#f8eef1;
+  line-height:1.9;
+}
+.container{max-width:1100px;margin:auto;padding:28px 16px 50px}
+.hero{
+  text-align:center;
+  padding:35px 20px;
+  margin-bottom:25px;
+  border:1px solid #6f2638;
+  border-radius:24px;
+  background:rgba(255,255,255,.05);
+  box-shadow:0 12px 40px rgba(0,0,0,.35);
+}
+.hero h1{margin:0 0 8px;font-size:30px;color:#ffd9df}
+.hero p{margin:0;color:#e8c8cf}
+.card{
+  background:#fff;
+  color:#25171b;
+  border-radius:20px;
+  margin:22px 0;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.card-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  padding:18px 20px;
+  background:linear-gradient(90deg,#7d1731,#a52b49);
+  color:white;
+}
+.card h2{font-size:20px;margin:0}
+.copy-btn{
+  border:0;
+  border-radius:12px;
+  padding:11px 16px;
+  cursor:pointer;
+  background:#fff;
+  color:#7d1731;
+  font-weight:bold;
+  font-size:14px;
+  white-space:nowrap;
+}
+.copy-btn:hover{background:#ffe9ee}
+.copy-btn.copied{background:#d7ffd9;color:#17621d}
+textarea{
+  display:block;
+  width:100%;
+  min-height:420px;
+  resize:vertical;
+  border:0;
+  outline:0;
+  padding:22px;
+  font-family:Arial, Tahoma, sans-serif;
+  font-size:15px;
+  line-height:1.8;
+  direction:ltr;
+  text-align:left;
+  background:#fffafc;
+  color:#24171b;
+}
+.footer{text-align:center;color:#d9b8c0;margin-top:30px;font-size:13px}
+@media(max-width:650px){
+  .card-head{align-items:flex-start;flex-direction:column}
+  .copy-btn{width:100%}
+  .hero h1{font-size:24px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="hero">
+    <h1>🍉 مجموعه پرامپت‌های ساخت تصاویر شب یلدا</h1>
+    <p>پرامپت‌ها از فایل شما استخراج شده‌اند. برای استفاده، روی «کپی پرامپت» بزنید.</p>
+  </header>
+  
+    <section class="card">
+      <div class="card-head">
+        <h2>پرامپت ساخت تصویر تک نفره</h2>
+        <button class="copy-btn" onclick="copyPrompt('prompt1', this)">📋 کپی پرامپت</button>
+      </div>
+      <textarea id="prompt1" readonly>Reference
+
+image: USE_UPLOADED_FACE (face identity locked, ref weight 1.0).
+
+Photorealistic
+
+studio portrait of the same person from the reference image, seated
+
+at a
+
+wooden
+
+table, warm Yalda-night setting. The person wears a deep burgundy/red
+
+velvet
+
+blazer
+
+and matching fedora hat, butterfly brooch on the lapel. She is
+
+smiling softly, eyes
+
+lowered
+
+toward an open book on the table, both hands gently resting on the
+
+book pages.
+
+Foreground
+
+arrangement: whole and halved pomegranates with visible arils, small
+
+clusters
+
+of
+
+red grapes, scattered pomegranate seeds on the table, three or four
+
+red candles of
+
+varying
+
+heights lit with warm flickering flames, a rustic clay pot at right.
+
+Background:
+
+blurred
+
+Persian carpet/rug with rich warm patterns (strong bokeh). Lighting:
+
+warm
+
+candlelight
+
+fill plus a large soft key light from slightly above-front (softbox)
+
+to keep skin
+
+tones
+
+natural and even; subtle rim light to separate dark hair from
+
+background. Camera:
+
+50mm
+
+equivalent lens, shallow depth of field (f/1.8–f/2.8), eye-level
+
+framing, tight-medium
+
+crop
+
+from chest up. Color grade: warm crimson and amber tones, natural
+
+skin tones, gentle
+
+contrast,
+
+cinematic film look, very detailed skin texture, realistic hair
+
+strands, soft specular
+
+highlights
+
+on arils and candle wax. Composition: subject slightly centered, book
+
+open in
+
+center,
+
+props balanced left and right, reflections of candlelight on wooden
+
+table visible.
+
+Mood:
+
+intimate, festive, cozy Yalda night. Output high-resolution,
+
+photorealistic, 8k where
+
+possible,
+
+filmic grain minimal</textarea>
+    </section>
+    
+    <section class="card">
+      <div class="card-head">
+        <h2>پرامپت ساخت تصویر دو نفره</h2>
+        <button class="copy-btn" onclick="copyPrompt('prompt2', this)">📋 کپی پرامپت</button>
+      </div>
+      <textarea id="prompt2" readonly>Use
+
+ONLY the uploaded face photo(s). Lock face identity 100%: same facial
+
+structure, skin
+
+texture,
+
+age, hairline, beard/makeup, and natural details. No beautification
+
+or face
+
+alteration.
+
+Create
+
+a high-end cinematic Yalda Night portrait. A stylish Iranian couple
+
+standing close
+
+together
+
+in front of deep burgundy velvet curtains. Warm, moody Persian
+
+atmosphere.
+
+Woman:
+
+wearing a cream-colored traditional Persian dress with delicate
+
+floral embroidery,
+
+modest
+
+and elegant, hair neatly styled, subtle makeup, pink-tinted round
+
+glasses. One
+
+hand
+
+resting gently on the man’s chest.
+
+Man:
+
+wearing a black tailored suit with a white turtleneck, red pocket
+
+square, well-groomed
+
+mustache
+
+and short beard, salt-and-pepper hair, pink-tinted round glasses,
+
+confident calm
+
+expression.
+
+Foreground
+
+table: classic Yalda Haft-Miveh setup — pomegranates (whole and
+
+cut),
+
+watermelon
+
+slices, grapes, oranges, bananas, mixed nuts, pistachios, almonds,
+
+walnuts,
+
+arranged
+
+on a Persian tablecloth.
+
+Props:
+
+brass lantern with warm candlelight hanging behind them, single red
+
+candle on a
+
+brass
+
+holder on the table.
+
+Lighting:
+
+soft cinematic studio lighting, warm tones, gentle shadows,
+
+Rembrandt-style
+
+light,
+
+shallow depth of field, ultra-realistic textures.
+
+Camera:
+
+medium shot, eye-level, 85mm lens look, high detail, photorealistic,
+
+editorial
+
+fashion
+
+photography style.
+
+No
+
+text, no logo, no watermark.</textarea>
+    </section>
+    
+    <section class="card">
+      <div class="card-head">
+        <h2>پرامپت ساخت تصویر سه نفره</h2>
+        <button class="copy-btn" onclick="copyPrompt('prompt3', this)">📋 کپی پرامپت</button>
+      </div>
+      <textarea id="prompt3" readonly>ultra
+
+photorealistic portrait of &lt;personA_token&gt; and &lt;personB_token&gt;
+
+with a 6-year-old girl
+
+in
+
+an elegant red-and-white formal dress, all posed in a luxurious
+
+vintage interior for Yalda
+
+night.
+
+The seated woman wearing deep red velvet dress and matching headpiece
+
+holds a
+
+ripe
+
+pomegranate in her gloved hands; the man stands behind in a dark
+
+tailored suit with
+
+burgundy
+
+tie. The little girl stands/sits next to them (to the left of the
+
+seated woman),
+
+wearing
+
+a red-and-white party dress with delicate lace, soft curls, innocent
+
+gentle smile,
+
+holding
+
+a small pomegranate or a decorative tray with pomegranate and
+
+candles. Warm
+
+cinematic
+
+Rembrandt lighting, soft shallow depth of field (85mm portrait,
+
+f/1.8), warm
+
+golden
+
+color grade, high detail skin texture, realistic fabric texture
+
+(velvet), elegant vintage
+
+furniture
+
+and framed paintings in the background, slight film grain, rich
+
+cinematic contrast.
+
+Make
+
+facial features match the reference subjects precisely (use
+
+DreamBooth tokens
+
+&lt;personA_token&gt;
+
+&lt;personB_token&gt;), natural skin tones, no exaggeration. Yalda
+
+theme:
+
+include
+
+subtle props — pomegranates, candles, gold tray, Persian textile,
+
+ambient warm
+
+glow.
+
+Photorealistic, 8k detail, very high quality</textarea>
+    </section>
+    
+    <section class="card">
+      <div class="card-head">
+        <h2>پرامپت ساخت تصویر کودکانه</h2>
+        <button class="copy-btn" onclick="copyPrompt('prompt4', this)">📋 کپی پرامپت</button>
+      </div>
+      <textarea id="prompt4" readonly>Use
+
+the uploaded image as the exact face reference
+
+The
+
+identity of the person MUST be preserved perfectly:
+
+same
+
+facial structure, eyes, nose, lips, skin texture, age, expression,
+
+and all natural details.
+
+Do
+
+NOT beautify, alter, or stylize the face.
+
+Face
+
+must look exactly like the uploaded person.
+
+Create
+
+a Yalda Night themed traditional Iranian portrait
+
+Subject:
+
+A
+
+young Iranian child sitting calmly, holding a small woven wicker
+
+basket filled with fresh
+
+red
+
+pomegranates.
+
+The
+
+subject is looking directly at the camera with a soft, natural,
+
+gentle expression.
+
+Clothing:
+
+Traditional
+
+Iranian dress in deep Yalda red (burgundy / crimson),
+
+made
+
+of velvet or matte fabric,
+
+decorated
+
+with delicate golden Persian patterns.
+
+Long
+
+sleeves, modest and elegant.
+
+Environment:
+
+A
+
+warm, cozy traditional Iranian interior,
+
+Persian
+
+carpet and patterned fabric backdrop,
+
+a
+
+small wooden table behind the subject.
+
+On
+
+the table: traditional brass samovar, old Persian lantern with warm
+
+glowing light, bowls
+
+of
+
+Yalda nuts.
+
+In
+
+the foreground: a sliced watermelon with vibrant red flesh.
+
+Lighting:
+
+Soft
+
+cinematic lighting, warm color temperature,
+
+Gentle
+
+window light from the front or side
+
+combined
+
+with warm lantern light.
+
+No
+
+harsh shadows, smooth and natural skin tones.
+
+Style
+
+&amp; Quality:
+
+Ultra
+
+photorealistic,
+
+fine
+
+art portrait photography,
+
+shallow
+
+depth of field,
+
+high
+
+detail on fabrics, skin, fruits, and metal objects.
+
+Natural
+
+colors, warm cinematic color grading.
+
+Mood:
+
+Traditional,
+
+nostalgic, cozy, festive Yalda Night atmosphere.
+
+High-end
+
+professional photography, 8K quality</textarea>
+    </section>
+    
+    <section class="card">
+      <div class="card-head">
+        <h2>پرامپت ساخت تصویر خواهر و برادری</h2>
+        <button class="copy-btn" onclick="copyPrompt('prompt5', this)">📋 کپی پرامپت</button>
+      </div>
+      <textarea id="prompt5" readonly>-
+
+برادری
+
+REF:
+
+[[REF_FACE]] — use this image as the ONLY face identity reference.
+
+LOCK FACE
+
+IDENTITY:
+
+preserve exact facial proportions, skin texture, hairline, eye shape,
+
+expression;
+
+do
+
+NOT alter age, gender, facial features or beautify.
+
+Scene:
+
+studio Yalda portrait, indoor still-life on left and two children on
+
+right. White painted
+
+brick
+
+wall background. Low vintage Persian rug on floor. Wooden bowls
+
+filled with
+
+pomegranates
+
+and persimmons, red velvet draped table with patterned Persian
+
+textile, lit
+
+candles
+
+(one tall red, one white), dried berry branches in a vase —
+
+arranged densely on left.
+
+Subjects:
+
+two children in formal black suits
+
+Child
+
+A (seated on a low velvet cube covered with light mauve satin): boy,
+
+wearing black
+
+suit,
+
+white shirt, red tie, black polished shoes, neutral/serious calm
+
+expression (match REF
+
+face
+
+exactly), hands relaxed on knees.
+
+Child
+
+B (standing behind/side): girl, wearing black suit, white blouse, red
+
+neck scarf, one
+
+hand
+
+gently on seated boy&#x27;s shoulder, soft confident smile (match REF face
+
+exactly if
+
+second
+
+ref provided), natural hair, minimal styling.
+
+Pose
+
+&amp; composition: 3:2 vertical crop, full-body to mid-calf, subjects
+
+centered-right, still-life
+
+composition
+
+balanced left. Girl standing, boy seated slightly forward. Eye-lines
+
+looking
+
+slightly
+
+toward camera. Gentle spacing between props and subjects so no
+
+overlap of face
+
+areas.
+
+Lighting
+
+&amp; camera: cinematic studio lighting — soft directional key from
+
+front-left (softbox),
+
+subtle
+
+rim light from right, warm candle fill on left, soft shadows, medium
+
+contrast.
+
+Camera
+
+lens ~85mm portrait focal length, aperture f/2.8–f/4 for slight
+
+background
+
+separation,
+
+high detail, natural skin tones, sharp focus on faces.
+
+Styling
+
+&amp; mood: elegant, formal, festive Yalda mood — warm reds, deep
+
+burgundy velvet
+
+textures,
+
+polished wood bowls, natural fruit textures, cozy and dignified.
+
+Color palette:
+
+deep
+
+red, burgundy, warm wood tones, black suits, white wall. No heavy
+
+retouching;
+
+natural
+
+skin pores preserved.
+
+Rendering
+
+&amp; quality: ultra-detailed, photorealistic, 8k-quality, film-grain
+
+minimal, realistic
+
+textiles
+
+and fruit textures, natural candle flame glow, realistic shadows and
+
+reflections.
+
+Negative
+
+/ do-not: no face swaps that change identity, no exaggerated makeup,
+
+no age
+
+morphing,
+
+no cartoon/cartoonish style, no extra people, no logos or text, avoid
+
+surreal/psychedelic
+
+colors</textarea>
+    </section>
+    
+  <div class="footer">طراحی صفحه وب با قابلیت کپی مستقیم پرامپت‌ها</div>
+</div>
+
+<script>
+async function copyPrompt(id, button) {
+  const el = document.getElementById(id);
+  try {
+    await navigator.clipboard.writeText(el.value);
+  } catch (e) {
+    el.select();
+    document.execCommand('copy');
+    el.setSelectionRange(0,0);
+  }
+  const old = button.innerText;
+  button.innerText = '✅ کپی شد';
+  button.classList.add('copied');
+  setTimeout(() => {
+    button.innerText = old;
+    button.classList.remove('copied');
+  }, 1600);
+}
+</script>
+</body>
+</html>
